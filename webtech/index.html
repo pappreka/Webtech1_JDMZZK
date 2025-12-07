@@ -1,0 +1,81 @@
+<!-- HTML5 dokumentum -->
+<!DOCTYPE html>
+<!-- Oldal nyelve -->
+<html lang="hu">
+<head>
+  <!-- Karakterkódolás -->
+  <meta charset="UTF-8" />
+  <!-- Reszponzív oldal -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Böngésző tab -->
+  <title>Cicamentő Alapítvány – Macska örökbefogadás</title>
+  <!-- Rövid leírás az oldalról -->
+  <meta name="description" content="Cicamentő Alapítvány – örökbe fogadható macskák, felelős örökbefogadás, kapcsolattartás." />
+  <!-- Külső stílus hozzákapcsolás -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fejléc és navigáció -->
+  <header role="banner">
+    <nav aria-label="Fő navigáció">
+      <div class="header-inner">
+        <div class="brand">Cicamentő Alapítvány</div>
+        <!-- Unordered list -->
+        <ul class="menu">
+          <!-- Aktív menüpont jelölve -->
+          <li><a href="index.html" class="active">Főoldal</a></li> <!-- Aktív osztály -->
+          <li><a href="macskak.html">Macskák</a></li>
+          <li><a href="orokbefogadas.html">Örökbefogadás</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="video.html">Videó</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="tartalom" class="container section">
+    <!-- Nyitó (hero) szekció -->
+    <section class="hero" aria-labelledby="hero-cim"> <!-- Összeköti a szekciót a címsorával -->
+      <div>
+        <p class="kicker">Örökbefogadás felelősséggel</p>
+        <h1 id="hero-cim">Szerető otthont keresünk cicáinknak</h1>
+        <p class="muted">
+          A <span class="highlight">Cicamentő Alapítvány</span> célja, hogy biztonságos, gondoskodó családot
+          találjunk a menhelyen élő macskáknak. Nézd meg a gazdira váró cicákat, és jelentkezz örökbefogadásra!
+        </p>
+        <!-- Gombok a macskák listájához és űrlaphoz -->
+        <div class="actions">
+          <a class="btn" href="macskak.html" aria-label="Örökbe fogadható macskák megtekintése">Macskák megtekintése</a>
+          <a class="btn outline" href="orokbefogadas.html" aria-label="Örökbefogadási űrlap megnyitása">Örökbefogadás</a>
+        </div>
+      </div>
+      <!-- Nyitó kép -->
+      <div>
+        <img src="macskak/aranyos_cica.jpg" alt="Barátságos cica fotója" class="main-image" />
+      </div>
+    </section>
+
+    <!-- Rövid bemutató kártya -->
+    <section class="section" aria-labelledby="miert-cim">
+      <!-- Kárty stílusú doboz -->
+      <div id="welcome" class="card">
+        <h2 id="miert-cim">Miért fogadj örökbe?</h2>
+        <ul>
+          <li>Mert egy életet mentesz meg</li>
+          <li>Mert hálás és szeretetteljes társad lesz</li>
+          <li>Mert segítesz tehermentesíteni a menhelyet</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lábléc -->
+  <footer role="contentinfo">
+    <p>&copy; 2025 Cicamentő Alapítvány</p>
+  </footer>
+
+  <!-- JS fájlok -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

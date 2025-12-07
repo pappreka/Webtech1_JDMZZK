@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Videó – Cicamentő</title>
+  <meta name="description" content="Rövid macskás videó – lejátszás vezérlése JavaScript kóddal." />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .video-wrap { max-width: 780px; margin: 18px auto; }
+    .video-controls { display:flex; gap:10px; margin-top:10px; flex-wrap:wrap; }
+    .video-note { font-size:.9rem; color:var(--text-muted); margin-top:6px; }
+  </style>
+</head>
+<body>
+  <header role="banner">
+    <nav aria-label="Fő navigáció">
+      <div class="header-inner">
+        <div class="brand">Cicamentő Alapítvány</div>
+        <ul class="menu">
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="macskak.html">Macskák</a></li>
+          <li><a href="orokbefogadas.html">Örökbefogadás</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="video.html" class="active">Videó</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section" role="main">
+    <article class="card video-wrap">
+      <h1>Macskás videó</h1>
+      <!-- Videó elem saját vezérléssel -->
+      <video id="cicaVideo" width="100%" controls poster="cica.png">
+        <source src="cica.mp4" type="video/mp4" />
+        A böngésződ nem támogatja a videólejátszást.
+      </video>
+
+      <!-- Gombok a videó kezelésére JS segítségével -->
+      <div class="video-controls">
+        <button id="playBtn"   type="button">Lejátszás</button>
+        <button id="pauseBtn"  type="button" class="secondary">Szünet</button>
+        <button id="slowerBtn" type="button" class="outline">Lassabb</button>
+        <button id="fasterBtn" type="button" class="outline">Gyorsabb</button>
+        <button id="muteBtn"   type="button" class="outline">Némítás</button>
+      </div>
+    </article>
+
+    <!-- Kísérő szöveg -->
+    <aside class="card">
+      <h2>Miért készült ez a videó?</h2>
+      <p>Megmutatjuk, mennyire barátságosak a cicáink – egy kis előzetes, mielőtt találkoznál velük.</p>
+    </aside>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 Cicamentő Alapítvány</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

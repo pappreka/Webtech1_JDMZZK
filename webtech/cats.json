@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2025-11-16",
+  "favourites": [
+    {
+        "name": "Bacon",
+        "age": "1-2 év",
+        "breed": "fehér házi hosszúszőrű",
+        "health": { "vaccinated": true, "neutered": true }
+      },
+      {
+        "name": "Bandit",
+        "age": "6-12 hónap",
+        "breed": "fehér-szürke házi rövidszőrű",
+        "health": { "vaccinated": true, "neutered": false }
+      },
+      {
+        "name": "Batman",
+        "age": "2-3 hónap",
+        "breed": "tarka házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Bibble",
+        "age": "2-3 hónap",
+        "breed": "világos házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Bob",
+        "age": "1-2 év",
+        "breed": "vörös házi rövidszőrű",
+        "health": { "vaccinated": true, "neutered": true }
+      },
+      {
+        "name": "Cheerios",
+        "age": "1-2 hónap",
+        "breed": "cirmos házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Cheeseburger",
+        "age": "3-4 hónap",
+        "breed": "fehér-szürke házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Dumpster",
+        "age": "2-3 hónap",
+        "breed": "fehér-barna foltos házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Fishbait",
+        "age": "3-5 hónap",
+        "breed": "cirmos házi rövidszőrű",
+        "health": { "vaccinated": true, "neutered": false }
+      },
+      {
+        "name": "Ginger",
+        "age": "1-2 hónap",
+        "breed": "vörös házi hosszúszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Gremlin",
+        "age": "1-2 hónap",
+        "breed": "fekete házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Ketchup",
+        "age": "4-6 hónap",
+        "breed": "fehér-fekete házi rövidszőrű",
+        "health": { "vaccinated": true, "neutered": true }
+      },
+      {
+        "name": "Lightning",
+        "age": "2-3 hónap",
+        "breed": "tarka házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "McQueen",
+        "age": "2-3 hónap",
+        "breed": "cirmos házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Monopoly",
+        "age": "3-4 hónap",
+        "breed": "fehér házi rövidszőrű",
+        "health": { "vaccinated": true, "neutered": false }
+      },
+      {
+        "name": "Noodle",
+        "age": "2-3 hónap",
+        "breed": "vörös házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Pickle",
+        "age": "3-4 hónap",
+        "breed": "fehér házi rövidszőrű",
+        "health": { "vaccinated": false, "neutered": false }
+      },
+      {
+        "name": "Skull_Crusher",
+        "age": "1-2 év",
+        "breed": "fehér házi rövidszőrű",
+        "health": { "vaccinated": true, "neutered": true }
+      },
+      {
+        "name": "Wet_Bread",
+        "age": "1-2 év",
+        "breed": "krémszínű házi rövidszőrű",
+        "health": { "vaccinated": true, "neutered": true }
+      },
+      {
+        "name": "William",
+        "age": "1-2 év",
+        "breed": "krémszínű-szürke házi rövidszőrű",
+        "health": { "vaccinated": true, "neutered": true }
+      }
+  ]
+}

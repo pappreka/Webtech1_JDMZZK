@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Örökbefogadási űrlap</title>
+  <meta name="description" content="Cicamentő Alapítvány – örökbefogadási űrlap: adatok megadása, cica választása, kapcsolattartás." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header role="banner">
+    <nav aria-label="Fő navigáció">
+      <div class="header-inner">
+        <div class="brand">Cicamentő Alapítvány</div>
+        <ul class="menu">
+          <li><a href="index.html">Főoldal</a></li>
+          <li><a href="macskak.html">Macskák</a></li>
+          <li><a href="orokbefogadas.html" class="active">Örökbefogadás</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+          <li><a href="video.html">Videó</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section" id="tartalom">
+    <h1>Örökbefogadási űrlap</h1>
+
+    <!-- Form - felhasználói adatok bekérése -->
+    <form id="adoptionForm" aria-describedby="form-help">
+      <p id="form-help" class="muted" style="margin:0 0 8px 0;">Kérjük, töltsd ki az alábbi mezőket.</p>
+
+      <!-- Név mező hibajelzéssel -->
+      <p class="form-row">
+        <label for="name">Név</label>
+        <input type="text" id="name" placeholder="Teljes neved" />
+        <span class="error-text hidden" id="err-name">Kérjük, add meg a neved!</span>
+      </p>
+
+      <!-- Email mező -->
+      <p class="form-row">
+        <label for="email">E-mail</label>
+        <input type="text" id="email" placeholder="pl. te@pelda.hu" />
+        <span class="error-text hidden" id="err-email">Kérjük, érvényes e-mail címet adj meg!</span>
+      </p>
+
+      <!-- Hírlevél checkbox -->
+      <p class="form-row">
+        <label><input type="checkbox" id="newsletter" /> Szeretnék hírlevelet kapni</label>
+      </p>
+
+      <!-- Telefonszám -->
+      <p class="form-row">
+        <label for="telefon">Telefonszám</label>
+        <input type="tel" id="telefon" name="telefon" placeholder="+36 30 123 4567" required />
+        <span class="error-text hidden" id="err-telefon">Kérjük, érvényes magyar telefonszámot adj meg!</span>
+      </p>
+
+      <!-- Bemutatkozó szöveg -->
+      <p class="form-row">
+        <label for="intro">Bemutatkozás</label>
+        <textarea id="intro" rows="4" cols="40" placeholder="Mesélj magadról, lakókörnyezetről, tapasztalatról..."></textarea>
+      </p>
+
+      <!-- Település lista datalist segítségével -->
+      <p class="form-row">
+        <label for="city">Lakóhely (ajánlott lista)</label>
+        <input list="cityOptions" id="city" name="city" placeholder="Írj be egy települést…" />
+        <datalist id="cityOptions">
+          <option value="Budapest"></option>
+          <option value="Debrecen"></option>
+          <option value="Miskolc"></option>
+          <option value="Pécs"></option>
+          <option value="Szeged"></option>
+        </datalist>
+      </p>
+
+      <!-- Szín választása -->
+      <p class="form-row">
+        <label for="catColor">Milyen színű cicát szeretnél?</label>
+        <input type="color" id="catColor" name="catColor" value="#d5b893" required />
+        <small class="error-message" id="catColorError"></small>
+      </p>
+
+      <!-- Radiobutton lista cicák kiválasztásához -->
+      <div class="form-row">
+        <span class="help" style="display:block; margin-bottom:6px;">Válassz cicát:</span>
+        <div class="inline" role="group" aria-label="Választható cicák">
+          <label><input type="radio" name="cat" value="Bacon" /> Bacon</label>
+          <label><input type="radio" name="cat" value="Bandit" /> Bandit</label>
+          <label><input type="radio" name="cat" value="Batman" /> Batman</label>
+          <label><input type="radio" name="cat" value="Bibble" /> Bibble</label>
+          <label><input type="radio" name="cat" value="Bob" /> Bob</label>
+          <label><input type="radio" name="cat" value="Cheerios" /> Cheerios</label>
+          <label><input type="radio" name="cat" value="Cheeseburger" /> Cheeseburger</label>
+          <label><input type="radio" name="cat" value="Dumpster" /> Dumpster</label>
+          <label><input type="radio" name="cat" value="Fishbait" /> Fishbait</label>
+          <label><input type="radio" name="cat" value="Ginger" /> Ginger</label>
+          <label><input type="radio" name="cat" value="Gremlin" /> Gremlin</label>
+          <label><input type="radio" name="cat" value="Ketchup" /> Ketchup</label>
+          <label><input type="radio" name="cat" value="Lightning" /> Lightning</label>
+          <label><input type="radio" name="cat" value="McQueen" /> McQueen</label>
+          <label><input type="radio" name="cat" value="Monopoly" /> Monopoly</label>
+          <label><input type="radio" name="cat" value="Noodle" /> Noodle</label>
+          <label><input type="radio" name="cat" value="Pickle" /> Pickle</label>
+          <label><input type="radio" name="cat" value="Skull_Crusher" /> Skull Crusher</label>
+          <label><input type="radio" name="cat" value="Wet_Bread" /> Wet Bread</label>
+          <label><input type="radio" name="cat" value="William" /> William</label>
+        </div>
+      </div>
+
+      <!-- Dátum -->
+      <p class="form-row">
+        <label for="adoptDate">Tervezett örökbefogadási dátum</label>
+        <input type="date" id="adoptDate" />
+      </p>
+
+      <!-- Küldés/Törlés gombok -->
+      <div class="form-row" style="display:flex; gap:10px;">
+        <button type="submit">Elküldés</button>
+        <button type="reset" class="secondary">Törlés</button>
+      </div>
+    </form>
+
+    <!-- Sikerüzenet -> JS mutatja ki -->
+    <div id="success" class="hidden" role="status" aria-live="polite">
+      Köszönjük az érdeklődést! Hamarosan felvesszük a kapcsolatot.
+    </div>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 Cicamentő Alapítvány</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
